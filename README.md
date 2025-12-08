@@ -7,7 +7,7 @@ This project provides a fast, modular, and visually appealing dashboard for scho
 ## 🎥 Demo
 
 Live Demo:
-- Production: https://hmschools.netlify.app  
+- Production: https://hmschool.netlify.app  
 - Staging:
 ---
 
