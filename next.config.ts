@@ -4,6 +4,7 @@ import { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  output: "export",
   // Skip ESLint checks during `next build` so linting issues don't block production builds.
   // The project's ESLint rules should still be run during development/CI.
   eslint: {
