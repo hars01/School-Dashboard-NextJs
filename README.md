@@ -1,4 +1,10 @@
 # 🏫 School Dashboard (Next.js)
+
+<img alt="License" src="https://img.shields.io/badge/license-MIT-blue.svg">
+<img alt="Next.js" src="https://img.shields.io/badge/next.js-v15+-black.svg">
+<img alt="TypeScript" src="https://img.shields.io/badge/typescript-5.x-blue.svg">
+<img alt="TailwindCSS" src="https://img.shields.io/badge/TailwindCSS-3.x-38B2AC.svg">
+
 A **modern, production-ready School Dashboard** built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**.  
 This project provides a fast, modular, and visually appealing dashboard for school management, course overviews, and student interactions.
 ---
@@ -186,9 +192,3 @@ Error Modes	Build errors, missing env, port conflicts
 Success Criteria	npm run dev and npm run build work flawlessly
 
 "A clean and simple dashboard represents a well-managed school." ✨
-
-
-<img alt="License" src="https://img.shields.io/badge/license-MIT-blue.svg">
-<img alt="Next.js" src="https://img.shields.io/badge/next.js-v15+-black.svg">
-<img alt="TypeScript" src="https://img.shields.io/badge/typescript-5.x-blue.svg">
-<img alt="TailwindCSS" src="https://img.shields.io/badge/TailwindCSS-3.x-38B2AC.svg">
